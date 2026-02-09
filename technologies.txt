@@ -1,0 +1,59 @@
+html,css,React,javascrpt,typescript,bootstrap,material ui,tailwind css,vite
+appwrite(allows you to create backend much faster and at very low cost than firebase pro plans)
+next.js,liveblocks,clerk
+
+flaticons,shadcn/ui(tailwind based),react-icons,hericons,ionicons	
+
+
+
+
+53. Use Claude AI to generate code (with claude 3.5 sonnet)
+54. Use Vercel v0 to generate React components
+55. NEW - Cursor AI - the AI code editor
+
+
+1. Firebase / Appwrite
+
+They provide their own SDKs.
+
+SDKs already have functions to fetch, update, and listen to data.
+
+They handle authentication, tokens, caching, and network requests for you.
+
+Because of this, you often don’t need Redux for managing server state.	
+
+Example: With Firebase Firestore, onSnapshot gives real-time updates directly to your component.
+
+Redux is optional here, only needed if:
+
+You have complex client-side state (like multi-step forms, cart items, UI state shared across many components).
+
+You want a single centralized store for multiple sources of data.
+
+2. Manual backend
+
+You don’t have a pre-made SDK like Firebase or Appwrite.
+
+You have to write API calls manually (fetch or axios).
+
+You have to handle loading states, caching, retries, errors yourself.
+
+Redux Toolkit (and especially RTK Query) helps by:
+
+Providing a central store for shared data.
+
+Automating API calls, caching, and background updates.
+
+Making state predictable and easy to debug.
+
+✅ Simple rule of thumb:
+
+Backend Type	SDK Exists?	Redux Toolkit Needed?
+Firebase / Appwrite	Yes	Optional (only for complex apps)
+Manual backend	No	Usually needed for global state and API handling
+
+So yes:
+
+Firebase/Appwrite = SDK already included → Redux optional
+
+Manual backend = no SDK → Redux Toolkit helps manage state + APIs
